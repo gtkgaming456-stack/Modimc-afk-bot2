@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "MODIMC_S01.aternos.me",
-    "port": 17036,
+    "ip": "Elytra_Mc.aternos.me",
+    "port": 59546,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -27,8 +27,8 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
+      "enabled": false,
+      "repeat": false,
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
